@@ -1,48 +1,29 @@
 Sorting Algorithm Visualizer and Benchmark
 
-Author: Kenny Wilson Course: CSCE 4110 – Algorithms Language: C++17
+Student: Kenny Wilson Course: CSCE 4110 – Algorithms Programming Language: C++17
 
-Project Description
+Description:
 
-A C++ program that demonstrates and compares four sorting algorithms:
+A C++ program that demonstrates and compares Bubble Sort, Insertion Sort, Merge Sort, and Quick Sort. The program allows users to generate arrays, enter custom numbers, visualize sorting, and compare algorithm performance.
 
-    Bubble Sort
-    Insertion Sort
-    Merge Sort
-    Quick Sort
+Features:
 
-The program generates different arrays, displays the sorting process, and compares algorithm performance using execution time, comparisons, and swaps or movements.
+Four sorting algorithms Random, sorted, reverse-sorted, and nearly sorted arrays Custom array input Console-based sorting visualization Counts comparisons, swaps, and moves Measures execution time Checks sorting correctness
 
-Features
+Requirements:
 
-    Random and custom array generation.
-    Console-based sorting visualization.
-    Performance benchmarking.
-    Sorting correctness checks.
+Windows Visual Studio Code MinGW-w64 C++ compiler (g++)
 
-Requirements
+How to Run:
 
-    Visual Studio Code
-    C++17 compiler
+Open the project folder in Visual Studio Code.
+Open the terminal.
+Compile the program 
 
-How to Run
+Usage:
 
-    Open the project folder in VS Code.
-    Open the integrated terminal.
-    Compile the program 
+Follow the numbered menu options to generate arrays, select sorting algorithms, view the sorting process, or benchmark all four algorithms.
 
-Menu Options
+Benchmarking:
 
-    Generate Random Array
-    Enter Custom Array
-    Bubble Sort
-    Insertion Sort
-    Merge Sort
-    Quick Sort
-    Benchmark All Algorithms
-    
-    Exit
-
-Author
-
-Kenny Wilson CSCE 4110 – Algorithms
+The benchmark compares all four algorithms using the same input array. Results include comparisons, swaps, moves, execution time, and correctness.
